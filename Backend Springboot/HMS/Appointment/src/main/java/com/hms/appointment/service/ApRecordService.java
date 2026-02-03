@@ -1,0 +1,17 @@
+package com.hms.appointment.service;
+
+import java.util.List;
+
+import com.hms.appointment.dto.ApRecordDTO;
+import com.hms.appointment.dto.RecordDetails;
+import com.hms.appointment.exception.HmsException;
+
+public interface ApRecordService {
+    public Long createApRecord(ApRecordDTO request) throws HmsException;
+    public void updateAprecord(ApRecordDTO request) throws HmsException;
+    public ApRecordDTO getApRecordByAppointmentId(Long appointmentId) throws HmsException;
+    public ApRecordDTO getAprecordDetailsByAppointmentId(Long appointmentId) throws HmsException;
+    public ApRecordDTO getApRecordById(Long recordId) throws HmsException;
+    List<RecordDetails>getRecordsByPatientId(Long patientId) throws HmsException;
+    Boolean isRecordExists(Long appointmentId) throws HmsException;
+}

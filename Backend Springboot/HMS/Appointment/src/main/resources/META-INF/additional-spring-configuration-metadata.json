@@ -1,0 +1,5 @@
+{"properties": [{
+  "name": "APPOINTMENT_NOT_FOUND",
+  "type": "java.lang.String",
+  "description": "A description for 'APPOINTMENT_NOT_FOUND'"
+}]}
